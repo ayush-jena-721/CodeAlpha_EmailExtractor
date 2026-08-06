@@ -1,0 +1,17 @@
+Welcome to our company.
+
+For enquiries contact:
+
+support@example.com
+
+sales@company.org
+
+Random Text
+
+hr@company.co.in
+
+john.doe@gmail.com
+
+Invalid@email
+
+hello@domain

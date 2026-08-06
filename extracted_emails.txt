@@ -1,0 +1,4 @@
+hr@company.co.in
+john.doe@gmail.com
+sales@company.org
+support@example.com
